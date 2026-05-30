@@ -17,7 +17,7 @@ class SubashM:
     name        = "Subash M"
     location    = "Salem, Tamil Nadu, India"
     degree      = "B.Tech AI & Data Science @ KIOT (2023–2027)"
-    cgpa        = 8.31
+    cgpa        = 8.302
 
     stack = [
         "Python", "Java", "C",
